@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="合成样例幻灯片：动态数组容量翻倍">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="120" y="110" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" letter-spacing="3" fill="#66665e">SLIDE 02 · 动态数组</text>
+  <text x="116" y="215" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', Georgia, serif" font-size="64" font-weight="600" fill="#1b1b18">容量翻倍，而不是加一</text>
+  <line x1="120" y1="260" x2="1480" y2="260" stroke="#deded6" stroke-width="2"/>
+
+  <g font-family="'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="28" fill="#1b1b18">
+    <text x="120" y="340" font-family="Consolas, monospace" font-size="24" fill="#8b8b80">01</text>
+    <text x="190" y="340">满载插入：先申请更大空间，再搬走 n 个元素</text>
+    <text x="120" y="410" font-family="Consolas, monospace" font-size="24" fill="#8b8b80">02</text>
+    <text x="190" y="410">扩容策略：1 → 2 → 4 → 8，只在 2 的幂次付出搬移</text>
+    <text x="120" y="480" font-family="Consolas, monospace" font-size="24" fill="#8b8b80">03</text>
+    <text x="190" y="480">n 次插入的搬移总量 ≤ 2n，摊还到每次是常数</text>
+  </g>
+
+  <g>
+    <rect x="120" y="700" width="90" height="90" fill="#1f5eff" opacity="0.16"/>
+    <text x="150" y="755" font-family="Consolas, monospace" font-size="22" fill="#17429f">1</text>
+    <rect x="240" y="640" width="120" height="150" fill="#1f5eff" opacity="0.28"/>
+    <text x="275" y="725" font-family="Consolas, monospace" font-size="22" fill="#17429f">2</text>
+    <rect x="390" y="560" width="180" height="230" fill="#1f5eff" opacity="0.46"/>
+    <text x="445" y="690" font-family="Consolas, monospace" font-size="22" fill="#17429f">4</text>
+    <rect x="600" y="430" width="270" height="360" fill="#1f5eff" opacity="0.66"/>
+    <text x="700" y="620" font-family="Consolas, monospace" font-size="22" fill="#17429f">8</text>
+  </g>
+  <line x1="120" y1="700" x2="120" y2="790" stroke="#1b1b18" stroke-width="2"/>
+  <text x="120" y="825" font-family="'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" fill="#66665e">横轴：插入次数 · 纵轴：搬移成本</text>
+  <text x="1180" y="825" font-family="Consolas, monospace" font-size="20" letter-spacing="2" fill="#8b8b80">总搬运 ≤ 2n</text>
+</svg>

@@ -1,0 +1,15 @@
+node_modules/
+*.log
+
+# 生成物：页面、帧副本与演示预览
+.dsh-lecture-dual/
+docs/demo/
+
+# 本机凭据一律不入库
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,0 +1,9 @@
+{
+  "frames": [
+    { "at": "00:00", "image": "slides/slide-01.svg", "label": "标题页" },
+    { "at": "05:00", "image": "slides/slide-02.svg", "label": "动态数组扩容" },
+    { "at": "10:00", "image": null, "needsLogin": true, "note": "需 ZJU 登录，未抓取；保留空框" },
+    { "at": "15:00", "image": "slides/slide-03.svg", "label": "并查集路径压缩" },
+    { "at": "18:00", "image": "slides/slide-04.svg", "needsLogin": true, "note": "抓取时该页缺失，按未抓取处理" }
+  ]
+}

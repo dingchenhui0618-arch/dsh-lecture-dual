@@ -1,0 +1,64 @@
+{
+  "name": "dsh-lecture-dual",
+  "version": "0.1.0",
+  "engines": { "dsh": ">=0.2.1-rc.2 <0.3.0" },
+  "description": "Source-faithful two-column lecture notes for DeepSeek Harness: slide frames on the left, timestamped notes on the right, honest empty boxes and a fixed provenance header.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./dual": "./lib/dual.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "docs/dual-page.png",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "prepack": "node scripts/build.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ],
+      "platform": "web"
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "lecture",
+    "slides",
+    "notes",
+    "provenance",
+    "zju"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dingchenhui0618-arch/dsh-lecture-dual.git"
+  },
+  "homepage": "https://github.com/dingchenhui0618-arch/dsh-lecture-dual#readme",
+  "bugs": {
+    "url": "https://github.com/dingchenhui0618-arch/dsh-lecture-dual/issues"
+  },
+  "license": "MIT"
+}

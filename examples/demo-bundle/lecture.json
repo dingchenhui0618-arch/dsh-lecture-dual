@@ -1,0 +1,13 @@
+{
+  "title": "摊还分析与并查集（合成样例）",
+  "subtitle": "双栏对齐页渲染样例 · 非真实课程",
+  "course": "示例课程 CS 101",
+  "lecturer": "示例讲师",
+  "replayUrl": "https://example.invalid/lecture-replay?course=demo-001",
+  "capturedAt": "2026-12-01",
+  "captions": "captions.vtt",
+  "frames": "frames.json",
+  "notes": "notes.json",
+  "sample": true,
+  "notice": "本页的讲座内容、字幕、幻灯片与回放地址全部是为演示排版而造的合成材料，不对应任何真实课程、教师或课堂。"
+}

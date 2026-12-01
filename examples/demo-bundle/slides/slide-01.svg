@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="合成样例幻灯片：摊还分析标题页">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <rect x="120" y="0" width="1" height="900" fill="#deded6"/>
+  <text x="160" y="120" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" letter-spacing="3" fill="#66665e">CS 101 · 合成样例</text>
+  <text x="156" y="330" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', Georgia, serif" font-size="104" font-weight="600" fill="#1b1b18">摊还分析</text>
+  <text x="160" y="410" font-family="'Inter', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="38" fill="#17429f">Amortized Analysis</text>
+  <line x1="160" y1="470" x2="760" y2="470" stroke="#1b1b18" stroke-width="2"/>
+  <text x="160" y="530" font-family="'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="28" fill="#1b1b18">动态数组扩容 · 并查集路径压缩</text>
+  <text x="160" y="580" font-family="'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#66665e">单次最坏与序列摊还是两把不同的尺子</text>
+  <g fill="#1f5eff">
+    <rect x="1060" y="640" width="80" height="120" opacity="0.18"/>
+    <rect x="1160" y="560" width="80" height="200" opacity="0.38"/>
+    <rect x="1260" y="460" width="80" height="300" opacity="0.62"/>
+    <rect x="1360" y="320" width="80" height="440" opacity="0.9"/>
+  </g>
+  <text x="1060" y="790" font-family="Consolas, monospace" font-size="20" fill="#66665e">1 · 2 · 4 · 8</text>
+  <text x="160" y="820" font-family="Consolas, monospace" font-size="20" letter-spacing="2" fill="#8b8b80">SLIDE 01 / 06 · LECTURE DUAL DEMO</text>
+</svg>

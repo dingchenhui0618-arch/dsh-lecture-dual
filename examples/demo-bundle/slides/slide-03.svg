@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="合成样例幻灯片：并查集路径压缩">
+  <rect width="1600" height="900" fill="#ffffff"/>
+  <text x="120" y="110" font-family="Consolas, 'Liberation Mono', monospace" font-size="22" letter-spacing="3" fill="#66665e">SLIDE 03 · 并查集</text>
+  <text x="116" y="215" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', Georgia, serif" font-size="64" font-weight="600" fill="#1b1b18">路径压缩，让下次查询更便宜</text>
+  <line x1="120" y1="260" x2="1480" y2="260" stroke="#deded6" stroke-width="2"/>
+
+  <g stroke="#c9c9c0" stroke-width="3" fill="none">
+    <line x1="300" y1="420" x2="300" y2="540"/>
+    <line x1="300" y1="540" x2="180" y2="660"/>
+    <line x1="300" y1="540" x2="420" y2="660"/>
+    <line x1="420" y1="660" x2="420" y2="760"/>
+  </g>
+  <g stroke="#1f5eff" stroke-width="3" stroke-dasharray="8 8" fill="none">
+    <line x1="420" y1="760" x2="300" y2="420"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="26" fill="#17429f">
+    <circle cx="300" cy="410" r="52" fill="#ffffff" stroke="#1b1b18" stroke-width="3"/>
+    <text x="285" y="420">root</text>
+    <circle cx="300" cy="550" r="42" fill="#ffffff" stroke="#c9c9c0" stroke-width="3"/>
+    <text x="288" y="560">a</text>
+    <circle cx="180" cy="670" r="42" fill="#ffffff" stroke="#c9c9c0" stroke-width="3"/>
+    <text x="168" y="680">b</text>
+    <circle cx="420" cy="670" r="42" fill="#ffffff" stroke="#c9c9c0" stroke-width="3"/>
+    <text x="408" y="680">c</text>
+    <circle cx="420" cy="770" r="42" fill="#ffffff" stroke="#1b1b18" stroke-width="3"/>
+    <text x="408" y="780">x</text>
+  </g>
+  <text x="520" y="770" font-family="'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="24" fill="#17429f">find(x) 之后，x 直接挂到根，路径上的节点被压平</text>
+
+  <g font-family="'Source Han Sans SC', 'Microsoft YaHei', sans-serif" font-size="26" fill="#1b1b18">
+    <text x="1080" y="380" font-family="Consolas, monospace" font-size="24" fill="#8b8b80">01</text>
+    <text x="1140" y="380">按秩合并：树高 O(log n)</text>
+    <text x="1080" y="450" font-family="Consolas, monospace" font-size="24" fill="#8b8b80">02</text>
+    <text x="1140" y="450">路径压缩：后续查询越来越便宜</text>
+    <text x="1080" y="520" font-family="Consolas, monospace" font-size="24" fill="#8b8b80">03</text>
+    <text x="1140" y="520">合并后 n 次操作：O(n α(n))</text>
+  </g>
+  <text x="120" y="850" font-family="Consolas, monospace" font-size="20" letter-spacing="2" fill="#8b8b80">SLIDE 03 / 06 · LECTURE DUAL DEMO</text>
+</svg>
