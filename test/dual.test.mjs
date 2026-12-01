@@ -328,10 +328,11 @@ test('renderPage marks a sample bundle and repeats its notice', () => {
 
 test('resolveInside accepts nested paths and rejects traversal or absolute paths', () => {
   const root = makeWorkspace()
+  const absolute = join(tmpdir(), 'lecture-dual-elsewhere')
   assert.match(resolveInside(root, 'a/b'), /a/)
   assert.throws(() => resolveInside(root, '..'), (error) => error.code === 'OUTSIDE_WORKSPACE')
   assert.throws(() => resolveInside(root, '../sibling'), (error) => error.code === 'OUTSIDE_WORKSPACE')
-  assert.throws(() => resolveInside(root, 'C:\\Windows'), (error) => error.code === 'OUTSIDE_WORKSPACE')
+  assert.throws(() => resolveInside(root, absolute), (error) => error.code === 'OUTSIDE_WORKSPACE')
 })
 
 // ---- buildPage ------------------------------------------------------------
